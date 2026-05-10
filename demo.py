@@ -43,14 +43,16 @@ number2 = int(input("Enter Second number: "))
 print(("\nNumber of flips needed: "), totalFlip(number1, number2))
 
 #AllSubString
-s = str(input("Enter string: "))
+def allss(s):
+    substrings = []
 
-substrings = []
+    for i in range(len(s)):
+        for j in range(i+1, len(s)+1):
+            substrings.append(s[i : j])
+    
+    print("\n")
+    for sub in substrings:
+        print(sub)
 
-for i in range(len(s)):
-    for j in range(i+1, len(s)+1):
-        substrings.append(s[i : j])
-
-print("\n")
-for sub in substrings:
-    print(sub)
+stng = str(input("Enter string: "))
+allss(stng)
